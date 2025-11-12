@@ -1,4 +1,2 @@
-/DelayArqui
-/DelayArqui.o
-/SampleOne
-/SampleOne.o
+*.o
+build/
